@@ -77,7 +77,7 @@ struct ProUpgradeView: View {
             }
             .navigationTitle("")
             .toolbar {
-                ToolbarItem(placement: .cancellationAction) {
+                ToolbarItem(placement: .topLeading) {
                     Button("Close") { dismiss() }
                 }
             }

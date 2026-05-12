@@ -114,10 +114,10 @@ struct AddPlantView: View {
             .navigationTitle("Add Plant")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
-                ToolbarItem(placement: .cancellationAction) {
+                ToolbarItem(placement: .topLeading) {
                     Button("Cancel") { dismiss() }
                 }
-                ToolbarItem(placement: .confirmationAction) {
+                ToolbarItem(placement: .topBarTrailing) {
                     Button("Done") {
                         viewModel.configure(modelContext: modelContext)
                         if viewModel.savePlant() != nil {

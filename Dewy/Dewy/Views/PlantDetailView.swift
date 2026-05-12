@@ -34,7 +34,7 @@ struct PlantDetailView: View {
         .navigationTitle(plant.name)
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
-            ToolbarItem(placement: .confirmationAction) {
+            ToolbarItem(placement: .topBarTrailing) {
                 Menu {
                     Button {
                         editName = plant.name
@@ -245,10 +245,10 @@ struct PlantDetailView: View {
             .navigationTitle("Edit Plant")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
-                ToolbarItem(placement: .cancellationAction) {
+                ToolbarItem(placement: .topLeading) {
                     Button("Cancel") { showEditSheet = false }
                 }
-                ToolbarItem(placement: .confirmationAction) {
+                ToolbarItem(placement: .topBarTrailing) {
                     Button("Save") {
                         viewModel.configure(modelContext: modelContext)
                         viewModel.updatePlant(
